@@ -1,0 +1,413 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		336C475E2FF9FBE600206B84 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 336C475D2FF9FBE600206B84 /* main.m */; };
+		336C47612FF9FBE600206B84 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 336C47602FF9FBE600206B84 /* AppDelegate.m */; };
+		336C47632FF9FBE600206B84 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 336C47622FF9FBE600206B84 /* Images.xcassets */; };
+		336C47662FF9FBE600206B84 /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = 336C47642FF9FBE600206B84 /* MainMenu.xib */; };
+		336C47722FF9FBE600206B84 /* WakatimeMenuBarTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 336C47712FF9FBE600206B84 /* WakatimeMenuBarTests.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		336C476C2FF9FBE600206B84 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 336C47502FF9FBE600206B84 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 336C47572FF9FBE600206B84;
+			remoteInfo = WakatimeMenuBar;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		336C47582FF9FBE600206B84 /* WakatimeMenuBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WakatimeMenuBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		336C475C2FF9FBE600206B84 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		336C475D2FF9FBE600206B84 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		336C475F2FF9FBE600206B84 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		336C47602FF9FBE600206B84 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		336C47622FF9FBE600206B84 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		336C47652FF9FBE600206B84 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MainMenu.xib; sourceTree = "<group>"; };
+		336C476B2FF9FBE600206B84 /* WakatimeMenuBarTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WakatimeMenuBarTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		336C47702FF9FBE600206B84 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		336C47712FF9FBE600206B84 /* WakatimeMenuBarTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WakatimeMenuBarTests.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		336C47552FF9FBE600206B84 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		336C47682FF9FBE600206B84 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		336C474F2FF9FBE600206B84 = {
+			isa = PBXGroup;
+			children = (
+				336C475A2FF9FBE600206B84 /* WakatimeMenuBar */,
+				336C476E2FF9FBE600206B84 /* WakatimeMenuBarTests */,
+				336C47592FF9FBE600206B84 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		336C47592FF9FBE600206B84 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				336C47582FF9FBE600206B84 /* WakatimeMenuBar.app */,
+				336C476B2FF9FBE600206B84 /* WakatimeMenuBarTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		336C475A2FF9FBE600206B84 /* WakatimeMenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				336C475F2FF9FBE600206B84 /* AppDelegate.h */,
+				336C47602FF9FBE600206B84 /* AppDelegate.m */,
+				336C47622FF9FBE600206B84 /* Images.xcassets */,
+				336C47642FF9FBE600206B84 /* MainMenu.xib */,
+				336C475B2FF9FBE600206B84 /* Supporting Files */,
+			);
+			path = WakatimeMenuBar;
+			sourceTree = "<group>";
+		};
+		336C475B2FF9FBE600206B84 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				336C475C2FF9FBE600206B84 /* Info.plist */,
+				336C475D2FF9FBE600206B84 /* main.m */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		336C476E2FF9FBE600206B84 /* WakatimeMenuBarTests */ = {
+			isa = PBXGroup;
+			children = (
+				336C47712FF9FBE600206B84 /* WakatimeMenuBarTests.m */,
+				336C476F2FF9FBE600206B84 /* Supporting Files */,
+			);
+			path = WakatimeMenuBarTests;
+			sourceTree = "<group>";
+		};
+		336C476F2FF9FBE600206B84 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				336C47702FF9FBE600206B84 /* Info.plist */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		336C47572FF9FBE600206B84 /* WakatimeMenuBar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 336C47752FF9FBE600206B84 /* Build configuration list for PBXNativeTarget "WakatimeMenuBar" */;
+			buildPhases = (
+				336C47542FF9FBE600206B84 /* Sources */,
+				336C47552FF9FBE600206B84 /* Frameworks */,
+				336C47562FF9FBE600206B84 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WakatimeMenuBar;
+			productName = WakatimeMenuBar;
+			productReference = 336C47582FF9FBE600206B84 /* WakatimeMenuBar.app */;
+			productType = "com.apple.product-type.application";
+		};
+		336C476A2FF9FBE600206B84 /* WakatimeMenuBarTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 336C47782FF9FBE600206B84 /* Build configuration list for PBXNativeTarget "WakatimeMenuBarTests" */;
+			buildPhases = (
+				336C47672FF9FBE600206B84 /* Sources */,
+				336C47682FF9FBE600206B84 /* Frameworks */,
+				336C47692FF9FBE600206B84 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				336C476D2FF9FBE600206B84 /* PBXTargetDependency */,
+			);
+			name = WakatimeMenuBarTests;
+			productName = WakatimeMenuBarTests;
+			productReference = 336C476B2FF9FBE600206B84 /* WakatimeMenuBarTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		336C47502FF9FBE600206B84 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0600;
+				ORGANIZATIONNAME = "Adithiya Venkatakrishnan";
+				TargetAttributes = {
+					336C47572FF9FBE600206B84 = {
+						CreatedOnToolsVersion = 6.0.1;
+					};
+					336C476A2FF9FBE600206B84 = {
+						CreatedOnToolsVersion = 6.0.1;
+						TestTargetID = 336C47572FF9FBE600206B84;
+					};
+				};
+			};
+			buildConfigurationList = 336C47532FF9FBE600206B84 /* Build configuration list for PBXProject "WakatimeMenuBar" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 336C474F2FF9FBE600206B84;
+			productRefGroup = 336C47592FF9FBE600206B84 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				336C47572FF9FBE600206B84 /* WakatimeMenuBar */,
+				336C476A2FF9FBE600206B84 /* WakatimeMenuBarTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		336C47562FF9FBE600206B84 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				336C47632FF9FBE600206B84 /* Images.xcassets in Resources */,
+				336C47662FF9FBE600206B84 /* MainMenu.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		336C47692FF9FBE600206B84 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		336C47542FF9FBE600206B84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				336C47612FF9FBE600206B84 /* AppDelegate.m in Sources */,
+				336C475E2FF9FBE600206B84 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		336C47672FF9FBE600206B84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				336C47722FF9FBE600206B84 /* WakatimeMenuBarTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		336C476D2FF9FBE600206B84 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 336C47572FF9FBE600206B84 /* WakatimeMenuBar */;
+			targetProxy = 336C476C2FF9FBE600206B84 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		336C47642FF9FBE600206B84 /* MainMenu.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				336C47652FF9FBE600206B84 /* Base */,
+			);
+			name = MainMenu.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		336C47732FF9FBE600206B84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.9;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		336C47742FF9FBE600206B84 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.9;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		336C47762FF9FBE600206B84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = WakatimeMenuBar/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		336C47772FF9FBE600206B84 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = WakatimeMenuBar/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		336C47792FF9FBE600206B84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(DEVELOPER_FRAMEWORKS_DIR)",
+					"$(inherited)",
+				);
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = WakatimeMenuBarTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WakatimeMenuBar.app/Contents/MacOS/WakatimeMenuBar";
+			};
+			name = Debug;
+		};
+		336C477A2FF9FBE600206B84 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(DEVELOPER_FRAMEWORKS_DIR)",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = WakatimeMenuBarTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WakatimeMenuBar.app/Contents/MacOS/WakatimeMenuBar";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		336C47532FF9FBE600206B84 /* Build configuration list for PBXProject "WakatimeMenuBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				336C47732FF9FBE600206B84 /* Debug */,
+				336C47742FF9FBE600206B84 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		336C47752FF9FBE600206B84 /* Build configuration list for PBXNativeTarget "WakatimeMenuBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				336C47762FF9FBE600206B84 /* Debug */,
+				336C47772FF9FBE600206B84 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+		336C47782FF9FBE600206B84 /* Build configuration list for PBXNativeTarget "WakatimeMenuBarTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				336C47792FF9FBE600206B84 /* Debug */,
+				336C477A2FF9FBE600206B84 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 336C47502FF9FBE600206B84 /* Project object */;
+}
